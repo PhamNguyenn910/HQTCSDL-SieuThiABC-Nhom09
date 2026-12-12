@@ -109,11 +109,11 @@ INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, Nga
 INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (5, 5, '2026-11-18 08:00', 50, 50, '2026-11-25', N'Đã giao đủ');
 INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (6, 7, '2026-11-20 08:00', 120, 120, '2026-11-28', N'Đã giao đủ');
 INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (7, 8, '2026-11-22 08:00', 40, 10, '2026-12-05', N'Giao một phần');
-INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (8, 9, '2026-11-25 08:00', 30, 30, '2026-12-02', N'Đã giao đủ');
+INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (8, 23, '2026-11-25 08:00', 30, 30, '2026-12-02', N'Đã giao đủ');
 INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (9, 10, '2026-12-01 08:00', 25, 0, '2026-12-12', N'Chờ giao');
 INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (10, 11, '2026-12-02 08:00', 30, 0, '2026-12-14', N'Chờ giao');
 INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (11, 12, '2026-12-03 08:00', 40, 15, '2026-12-15', N'Giao một phần');
-INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (12, 13, '2026-12-04 08:00', 20, 20, '2026-12-07', N'Đã giao đủ');
+INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (12, 24, '2026-12-04 08:00', 20, 20, '2026-12-07', N'Đã giao đủ');
 INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (13, 14, '2026-12-05 08:00', 20, 0, '2026-12-16', N'Chờ giao');
 INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (14, 53, '2026-12-06 08:00', 10, 0, '2026-12-15', N'Chờ giao');
 INSERT INTO dbo.DONDATHANG (MaDDH, MaMH, NgayDat, SoLuongDat, SoLuongDaNhan, NgayHenGiao, TrangThai) VALUES (15, 54, '2026-12-06 08:00', 10, 8, '2026-12-15', N'Giao một phần');
@@ -133,7 +133,7 @@ INSERT INTO dbo.LANGIAOHANG (MaLG, ThoiDiemNhan) VALUES (7, '2026-11-28 10:30');
 INSERT INTO dbo.LANGIAOHANG (MaLG, ThoiDiemNhan) VALUES (8, '2026-12-05 11:00');
 INSERT INTO dbo.LANGIAOHANG (MaLG, ThoiDiemNhan) VALUES (9, '2026-12-06 08:00');
 INSERT INTO dbo.LANGIAOHANG (MaLG, ThoiDiemNhan) VALUES (10, '2026-12-07 09:00');
-INSERT INTO dbo.LANGIAOHANG (MaLG, ThoiDiemNhan) VALUES (11, '2026-12-07 15:00');
+INSERT INTO dbo.LANGIAOHANG (MaLG, ThoiDiemNhan) VALUES (11, '2026-11-23 08:00');
 SET IDENTITY_INSERT dbo.LANGIAOHANG OFF;
 GO
 
@@ -141,7 +141,7 @@ INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (1, 1, 60);
 INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (2, 1, 40);
 INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (3, 2, 40);
 INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (4, 3, 50);
-INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (5, 4, 200);
+INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (5, 4, 150);
 INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (6, 5, 50);
 INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (7, 6, 120);
 INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (7, 8, 30);
@@ -149,6 +149,7 @@ INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (8, 7, 10);
 INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (8, 12, 20);
 INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (9, 11, 15);
 INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (10, 15, 8);
+INSERT INTO dbo.CHITIETGIAOHANG (MaLG, MaDDH, SoLuongNhan) VALUES (11, 4, 50);
 GO
 
 SET IDENTITY_INSERT dbo.PHIEUDIEUCHINHTON ON;
